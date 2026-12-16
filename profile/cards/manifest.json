@@ -1,0 +1,126 @@
+{
+  "blocks": [
+    {
+      "items": [
+        {
+          "id": "header",
+          "width": "100%",
+          "alt": "Piyush Kumar, Software engineer in New Delhi, India, shown as a portrait and name made of squares"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "about",
+          "width": "100%",
+          "alt": "About me as a git log, newest commit first"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "stack",
+          "width": "100%",
+          "alt": "Tech stack: Python, MySQL, HTML, CSS, C"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "stats",
+          "width": "49%",
+          "alt": "GitHub stats as towers of blocks: commits, pull requests, issues, stars, repos"
+        },
+        {
+          "id": "languages",
+          "width": "49%",
+          "alt": "Language mix as a 10 by 10 grid, each square is 1 percent"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "streak",
+          "width": "100%",
+          "alt": "Contribution graph for the past year with total, current streak and longest streak"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "projects-heading",
+          "width": "100%",
+          "alt": "Projects"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "project-1",
+          "width": "49%",
+          "alt": "Python-biggener-projects: A collection of beginner Python projects. Language: Python.",
+          "href": "https://github.com/piyush2423/Python-biggener-projects"
+        },
+        {
+          "id": "project-2",
+          "width": "49%",
+          "alt": "MY-FIRST-PROJECT: My first project on GitHub. ",
+          "href": "https://github.com/piyush2423/MY-FIRST-PROJECT/tree/main"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "project-3",
+          "width": "49%",
+          "alt": "Tkinter Calculator: A basic calculator with buttons, built with Tkinter. Language: Python.",
+          "href": "https://github.com/piyush2423/Python-biggener-projects/blob/main/feat%3A%20add%20basic%20Tkinter%20calculator%20with%20buttons"
+        },
+        {
+          "id": "project-4",
+          "width": "49%",
+          "alt": "Daily Expense Tracker: A daily expense tracker written in Python. Language: Python.",
+          "href": "https://github.com/piyush2423/Python-biggener-projects/blob/main/Daily%20Expense%20Tracker.py"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "link-github",
+          "width": "23%",
+          "alt": "GitHub",
+          "href": "https://github.com/piyush2423"
+        },
+        {
+          "id": "link-linkedin",
+          "width": "23%",
+          "alt": "LinkedIn",
+          "href": "https://www.linkedin.com/in/piyush-kumar-327264385"
+        },
+        {
+          "id": "link-email",
+          "width": "23%",
+          "alt": "Email",
+          "href": "mailto:piyush.kr.2423@gmail.com"
+        }
+      ]
+    },
+    {
+      "items": [
+        {
+          "id": "footer",
+          "width": "100%",
+          "alt": "git push origin main: everything up-to-date"
+        }
+      ]
+    }
+  ]
+}

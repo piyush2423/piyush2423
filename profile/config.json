@@ -1,0 +1,169 @@
+{
+  "username": "piyush2423",
+  "displayName": "Piyush Kumar",
+  "headerName": "PIYUSH",
+  "role": "Software engineer",
+  "location": "New Delhi, India",
+  "photo": {
+    "file": "profile/assets/photo.jpg",
+    "crop": {
+      "left": 25,
+      "top": 8,
+      "size": 352
+    }
+  },
+  "about": [
+    {
+      "message": "Building a full stack project",
+      "date": "today"
+    },
+    {
+      "message": "Learned HTML and CSS",
+      "date": "last month"
+    },
+    {
+      "message": "Started coding",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": [
+        "python"
+      ],
+      "fallback": "python"
+    },
+    {
+      "name": "MySQL",
+      "icon": [
+        "mysql"
+      ],
+      "fallback": "mysql"
+    },
+    {
+      "name": "HTML",
+      "icon": [
+        "html5"
+      ],
+      "fallback": "html"
+    },
+    {
+      "name": "CSS",
+      "icon": [
+        "css3",
+        "css"
+      ],
+      "fallback": "css"
+    },
+    {
+      "name": "C",
+      "icon": [
+        "c"
+      ],
+      "fallback": "c"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Python-biggener-projects",
+      "url": "https://github.com/piyush2423/Python-biggener-projects",
+      "description": "A collection of beginner Python projects.",
+      "language": "Python",
+      "tags": [
+        "python",
+        "beginner"
+      ]
+    },
+    {
+      "name": "MY-FIRST-PROJECT",
+      "url": "https://github.com/piyush2423/MY-FIRST-PROJECT/tree/main",
+      "description": "My first project on GitHub.",
+      "tags": [
+        "first project"
+      ]
+    },
+    {
+      "name": "Tkinter Calculator",
+      "url": "https://github.com/piyush2423/Python-biggener-projects/blob/main/feat%3A%20add%20basic%20Tkinter%20calculator%20with%20buttons",
+      "description": "A basic calculator with buttons, built with Tkinter.",
+      "language": "Python",
+      "tags": [
+        "python",
+        "tkinter",
+        "gui"
+      ]
+    },
+    {
+      "name": "Daily Expense Tracker",
+      "url": "https://github.com/piyush2423/Python-biggener-projects/blob/main/Daily%20Expense%20Tracker.py",
+      "description": "A daily expense tracker written in Python.",
+      "language": "Python",
+      "tags": [
+        "python",
+        "tracker"
+      ]
+    }
+  ],
+  "projectsUrl": "https://github.com/piyush2423?tab=repositories",
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "url": "https://github.com/piyush2423",
+      "icon": [
+        "github"
+      ],
+      "fallback": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/piyush-kumar-327264385",
+      "icon": [
+        "linkedin"
+      ],
+      "fallback": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "url": "mailto:piyush.kr.2423@gmail.com",
+      "icon": [
+        "gmail"
+      ],
+      "fallback": "mail"
+    }
+  ],
+  "theme": {
+    "accentName": "blue",
+    "light": {
+      "card": "#F3F7FC",
+      "border": "#D3DEEC",
+      "text": "#0B1220",
+      "muted": "#566882",
+      "squares": [
+        "#E3EAF3",
+        "#BFD6F7",
+        "#82B0F0",
+        "#1D6FE8",
+        "#0E3F9A"
+      ],
+      "glow": "#9CC6FF"
+    },
+    "dark": {
+      "card": "#0A0F18",
+      "border": "#1A2638",
+      "text": "#EAF1FB",
+      "muted": "#8DA0BB",
+      "squares": [
+        "#101A26",
+        "#0E2A55",
+        "#123F8F",
+        "#1D6FE8",
+        "#5AA2FF"
+      ],
+      "glow": "#CFE4FF"
+    }
+  }
+}
